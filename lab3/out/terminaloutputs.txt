@@ -1,0 +1,98 @@
+./run.sh idle_power
+Waiting for rest state: CPU  0% busy (limit 5%), 57.1 C (limit 59 C) - 5/5 s   
+Measuring idle power: run 1 of 5 (10 s)... 2.43 W
+Measuring idle power: run 2 of 5 (10 s)... 2.46 W
+Measuring idle power: run 3 of 5 (10 s)... 2.45 W
+Measuring idle power: run 4 of 5 (10 s)... 2.46 W
+Measuring idle power: run 5 of 5 (10 s)... 2.46 W
+-------------------------------------------
+ Idle Power          : 2.46 W   (median of 5 runs)
+ Time                : 50.01 s
+ Power samples       : 2121
+ Frequency           : 2400 MHz (userspace)
+ Temperature         : 57.1 -> 56.5 C
+ Other programs      : 0.1% of the CPU
+-------------------------------------------
+
+./run.sh memory_roof
+Waiting for rest state: CPU  0% busy (limit 5%), 57.6 C (limit 59 C) - 5/5 s   
+Measuring the memory roof...
+-------------------------------------------
+ Sustained Bandwidth : 10.99 GB/s
+ Power               : 5.84 W   (average over the run)
+ Time                : 6.07 s
+ Power samples       : 198
+ Frequency           : 2400 MHz (userspace)
+ Temperature         : 57.6 -> 64.8 C
+ Other programs      : 0.0% of the CPU
+-------------------------------------------
+
+./run.sh compute_roof
+Waiting for rest state: CPU  0% busy (limit 5%), 56.5 C (limit 59 C) - 5/5 s   
+Measuring the compute roof...
+-------------------------------------------
+ Peak compute        : 148.84 GFLOP/s
+ Power               : 7.48 W   (average over the run)
+ Time                : 6.02 s
+ Power samples       : 237
+ Frequency           : 2400 MHz (userspace)
+ Temperature         : 56.5 -> 69.2 C
+ Other programs      : 0.2% of the CPU
+-------------------------------------------
+
+./run.sh fma 4
+Waiting for rest state: CPU  0% busy (limit 5%), 58.2 C (limit 59 C) - 5/5 s   
+Measuring fma with 4 iters...
+-------------------------------------------
+ Kernel              : fma_4
+ Performance         : 9.53 GFLOP/s
+ Power               : 6.42 W   (average over the run)
+ Time                : 6.04 s
+ Power samples       : 193
+ Frequency           : 2400 MHz (userspace)
+ Temperature         : 58.2 -> 67.0 C
+ Other programs      : 0.0% of the CPU
+-------------------------------------------
+
+./run.sh fma 24
+Waiting for rest state: CPU  0% busy (limit 5%), 58.2 C (limit 59 C) - 5/5 s   
+Measuring fma with 24 iters...
+-------------------------------------------
+ Kernel              : fma_24
+ Performance         : 54.86 GFLOP/s
+ Power               : 7.65 W   (average over the run)
+ Time                : 6.04 s
+ Power samples       : 198
+ Frequency           : 2400 MHz (userspace)
+ Temperature         : 58.2 -> 70.3 C
+ Other programs      : 0.0% of the CPU
+-------------------------------------------
+
+./run.sh fma 42
+Waiting for rest state: CPU  0% busy (limit 5%), 58.2 C (limit 59 C) - 5/5 s   
+Measuring fma with 42 iters...
+-------------------------------------------
+ Kernel              : fma_42
+ Performance         : 89.39 GFLOP/s
+ Power               : 7.92 W   (average over the run)
+ Time                : 6.04 s
+ Power samples       : 202
+ Frequency           : 2400 MHz (userspace)
+ Temperature         : 58.2 -> 72.5 C
+ Other programs      : 0.0% of the CPU
+-------------------------------------------
+
+./run.sh fma 56
+Waiting for rest state: CPU  0% busy (limit 5%), 57.6 C (limit 59 C) - 5/5 s   
+Measuring fma with 56 iters...
+-------------------------------------------
+ Kernel              : fma_56
+ Performance         : 103.78 GFLOP/s
+ Power               : 8.23 W   (average over the run)
+ Time                : 6.05 s
+ Power samples       : 208
+ Frequency           : 2400 MHz (userspace)
+ Temperature         : 57.6 -> 74.1 C
+ Other programs      : 0.2% of the CPU
+-------------------------------------------
+

@@ -1,0 +1,11 @@
+{
+  "_note": "Run ./run.sh calibrate first: it measures the roofs and idle power of your Pi and writes them here. Then fill in the two intensities (pre-lab P.1). The Lab 1 ceilings are reference values.",
+  "lab3_2400": {
+    "idle_power_w": null,
+    "memory_roof": { "bandwidth_gb_s": null, "power_w": null },
+    "compute_roof": { "gflop_s": null, "power_w": null }
+  },
+  "lab3_1500": { "idle_power_w": null },
+  "lab1_ceilings": { "scalar_1_core_gflop_s": 9.59, "scalar_4_cores_gflop_s": 36.59 },
+  "intensity": { "preproc": null, "conv": null }
+}
