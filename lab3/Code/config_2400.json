@@ -1,0 +1,13 @@
+{
+  "idle_power_w": null,
+  "memory_roof": { "bandwidth_gb_s": null, "power_w": null },
+  "compute_roof": { "gflop_s": null, "power_w": null },
+  "kernels": {
+    "fma_4":   { "gflop_s": null, "power_w": null },
+    "fma_24":  { "gflop_s": null, "power_w": null },
+    "fma_42":  { "gflop_s": null, "power_w": null },
+    "fma_56":  { "gflop_s": null, "power_w": null },
+    "fma_128": { "gflop_s": null, "power_w": null },
+    "fma_512": { "gflop_s": null, "power_w": null }
+  }
+}

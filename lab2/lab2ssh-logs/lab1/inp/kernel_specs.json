@@ -1,0 +1,6 @@
+{
+"fma": {"measured_gflops": 5.575, "operational_intensity": 12.5},
+"dot": {"measured_gflops": 2.382, "operational_intensity": 0.25},
+"poly": {"measured_gflops": 9.465, "operational_intensity": 25},
+"triad": {"measured_gflops": 1.067, "operational_intensity": 0.125}
+}

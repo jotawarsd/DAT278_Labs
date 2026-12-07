@@ -1,0 +1,15 @@
+Task 1
+1500 MHZ
+{
+"fma": {"measured_gflops": 3.485, "operational_intensity": 12.5},
+"dot": {"measured_gflops": 2.043, "operational_intensity": 0.25},
+"poly": {"measured_gflops": 5.918, "operational_intensity": 25},
+"triad": {"measured_gflops": 1.008, "operational_intensity": 0.125}
+}
+
+{
+  "bandwidth_gb_s": 7.60,
+  "peak_gflops": 6.00
+}
+
+2400 MHZ
